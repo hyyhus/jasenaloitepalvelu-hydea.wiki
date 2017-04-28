@@ -1,1 +1,0 @@
-![Hydea Entity Relationship graph](http://imgur.com/a/2Pf2n)
