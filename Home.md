@@ -8,4 +8,6 @@
 
 [[Ympäristömuuttujat]]
 
+[[Varmuuskopiot]]
+
 [[Käyttöoikeudet]]
