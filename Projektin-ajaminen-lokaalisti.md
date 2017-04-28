@@ -1,4 +1,4 @@
-Sovellus käynnistyy sellaisenaan localhostissa, mutta kirjautuminen vaatii hakan idp:n, tämän voi kiertää revertoimalla neljä committia jolloin kirjautuneen käyttäjän pääsee vaihtamaan suoraan käyttäjälistauksesta.
+Sovellus käynnistyy sellaisenaan localhostissa, mutta kirjautuminen vaatii hakan idp:tä toimiakseen. Tämän voi kiertää revertoimalla neljä committia jolloin kirjautuneen käyttäjän pääsee vaihtamaan suoraan käyttäjälistauksesta.
 
 commitin joka poistaa new sessionin reiteistä:
 7b14b7a25e94235876bb75e3d60198bbabd04748
