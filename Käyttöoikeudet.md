@@ -20,5 +20,6 @@ Moderaattorit:
 * Moderoi kommentti piiloon
 * Moderoi kommentti näkyviin
 * Aseta idean kommenttien esimoderointi päälle tai pois
+* Muokkaa Faq:ta
 
 Bannattu käyttäjä ei pysty tekemään mitään toimenpiteitä jotka vaatisivat moderaattorin, adminin tai normaalin käyttäjän oikeuksia, lisäksi bannatulle käyttäjälle näytetään näitä yrittäessä virheviesti sivun yläreunassa,
