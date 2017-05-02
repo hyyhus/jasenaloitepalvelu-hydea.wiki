@@ -1,4 +1,4 @@
-Sovellus käynnistyy sellaisenaan localhostissa, mutta kirjautuminen vaatii hakan idp:tä toimiakseen. Tämän voi kiertää revertoimalla neljä committia jolloin kirjautuneen käyttäjän pääsee vaihtamaan suoraan käyttäjälistauksesta.
+Sovellus käynnistyy sellaisenaan localhostissa, ulkoisia riippuvuuksia on sqlite3, xmlsec1 ja libxmlsec1-dev. Kirjautuminen vaatii hakan idp:tä toimiakseen. Tämän voi kiertää revertoimalla seuraavat neljä committia jolloin kirjautuneen käyttäjän pääsee vaihtamaan suoraan käyttäjälistauksesta.
 
 commitin joka poistaa new sessionin reiteistä:  
 
