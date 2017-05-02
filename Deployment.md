@@ -5,6 +5,6 @@ DOCKER_USERNAME
 DOCKER_PASSWORD  
 Jotka vastaavat heroku käyttäjää jolla on kontribuutio-oikeudet sovellukseen.
 
-Herokun Docker toteutukseen liittyviä erikoisuuskia on myös herokun postgresql toteutus, jossa railsin tietokantayhteys toimii automaattisesti DATABASE_URL muuttujan kautta, jos palvelun siirtää pois herokusta on tietokantayhteys konfiguroitava muuten (kannan ajaminen containerissa ei ole hyvä ajatus).
+Herokun Docker toteutukseen liittyviä erikoisuuksia on myös herokun postgresql toteutus, jossa railsin tietokantayhteys toimii automaattisesti DATABASE_URL muuttujan kautta, jos palvelun siirtää pois herokusta on tietokantayhteys konfiguroitava muuten (kannan ajaminen containerissa ei ole hyvä ajatus).
 
 Dockerfile käynnistää myös palvelimen $PORT ympäristömuuttujalla joka on Herokun oma muuttuja, tämä on vaihdettava johonkin muuhun ja EXPOSE käskyyn jotta palvelin on tavoitettavissa containerin ulkopuolelta.
