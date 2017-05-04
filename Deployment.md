@@ -6,7 +6,7 @@ Automaattisesti CI/CD:n kautta testiympäristöön menevä branch, sekin deploya
 
 ## Github -> Travis => docker push => Heroku
 
-.travis.yml on konfiguroitu deployaamaan herokuun on_success skriptissä, pull requestit buildataan, mutta niitä ei deployata. Jotta deployment onnistuu on repoa seuraavaan travikseen asetettava ympäristömuuttujiin:  
+.travis.yml on konfiguroitu deployaamaan herokuun on_success skriptissä, myös pull requestit buildataan, mutta niitä ei deployata. Jotta deployment onnistuu on repoa seuraavaan travikseen asetettava ympäristömuuttujiin:  
 DOCKER_USERNAME = heroku tilin sähköpostiosoite  
 DOCKER_PASSWORD = heroku tilin apikey  
 Lisää tietoa miten heroku käsittelee dockeria:  
@@ -22,4 +22,4 @@ https://docs.travis-ci.com/user/docker/
 Herokun Docker toteutukseen liittyviä erikoisuuksia on myös herokun postgresql toteutus, jossa railsin tietokantayhteys toimii automaattisesti DATABASE_URL muuttujan kautta, jos palvelun siirtää pois herokusta on tietokantayhteys konfiguroitava muuten (kannan ajaminen containerissa ei ole hyvä ajatus).
 
 ## Dockerfilestä
-Dockerfile käynnistää myös palvelimen $PORT ympäristömuuttujalla joka on Herokun oma muuttuja, tämä on vaihdettava johonkin muuhun ja EXPOSE käskyyn jotta palvelin on tavoitettavissa containerin ulkopuolelta.
+Dockerfile käynnistää myös palvelimen $PORT ympäristömuuttujalla joka on Herokun käyttämä muuttuja. Mikäli sovellus halutaan siirtää johonkin toiseen palvelinympäristöö on tämä muutettava ja lisättävä EXPOSE käsky jotta palvelin on tavoitettavissa containerin ulkopuolelta.
