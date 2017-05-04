@@ -1,4 +1,10 @@
-# Github -> Travis => docker push => Heroku
+## Master  
+Automaattisesti CI/CD tuotantoon menevä branch, se deployaantuu heroku appiin joka on rekisteröity service provideriksi hakassa.
+
+## Integration  
+Automaattisesti CI/CD:n kautta testiympäristöön menevä branch, sekin deployataan herokuun, mutta hydea-qa applikaatioon jossa kirjautuminen toimii [Hakan testipalvelimia vasten](https://wiki.eduuni.fi/display/CSCHAKA/Testipalvelimet). Kirjautumispainike ohjaa hakan testi idp:lle jossa tunnuksille teppo/testaaja ohjautuu takaisin applikaatioon ja kirjaa käyttäjän sisään. hydea-qa:ssa on myös mahdollistettu istunnon käyttäjän vaihtaminen [Käyttäjäsivulta](https://hydea-qa.herokuapp.com/users) impersonate napin kautta.
+
+## Github -> Travis => docker push => Heroku
 
 .travis.yml on konfiguroitu deployaamaan herokuun on_success skriptissä, tämän vuoksi pull requestien buildaamisen päällä pitäminen ei ole kannattavaa sillä travis deployaa myös ne. Jotta deployment onnistuu on repoa seuraavaan travikseen asetettava ympäristömuuttujiin:  
 DOCKER_USERNAME = heroku tilin sähköpostiosoite  
