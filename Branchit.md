@@ -1,0 +1,3 @@
+Master on automaattisesti CI/CD tuotantoon menevä branch, se deployaantuu heroku appiin joka on rekisteröity service provideriksi hakassa.
+
+Integration on automaattisesti CI/CD:n kautta testiympäristöön menevä branch, sekin deployataan herokuun, mutta hydea-qa applikaatioon jossa kirjautuminen toimii [Hakan testipalvelimia vasten](https://wiki.eduuni.fi/display/CSCHAKA/Testipalvelimet). Kirjautumispainike ohjaa hakan testi idp:lle jossa tunnuksille teppo/testaaja ohjautuu takaisin applikaatioon ja kirjaa käyttäjän sisään. hydea-qa:ssa on myös mahdollistettu istunnon käyttäjän vaihtaminen [Käyttäjäsivulta](https://hydea-qa.herokuapp.com/users) impersonate napin kautta.
