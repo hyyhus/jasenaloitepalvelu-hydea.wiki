@@ -4,6 +4,9 @@ Automaattisesti CI/CD tuotantoon menevä branch, se deployaantuu heroku appiin j
 ## Integration  
 Automaattisesti CI/CD:n kautta testiympäristöön menevä branch, sekin deployataan herokuun, mutta hydea-qa applikaatioon jossa kirjautuminen toimii [Hakan testipalvelimia vasten](https://wiki.eduuni.fi/display/CSCHAKA/Testipalvelimet). Kirjautumispainike ohjaa hakan testi idp:lle jossa tunnuksille teppo/testaaja ohjautuu takaisin applikaatioon ja kirjaa käyttäjän sisään. hydea-qa:ssa on myös mahdollistettu istunnon käyttäjän vaihtaminen [Käyttäjäsivulta](https://hydea-qa.herokuapp.com/users) impersonate napin kautta.
 
+### Workflow
+Muutokset tulisi tehdä siten, että branchille tehdään checkout masterista, toteutetaan muutokset, mergetetään integrationiin josta CI/CD deployaa ne hydea-qa:han ja kun muutoksiin ollaan tyytyväisiä viedään ne tuotantoon mergettämällä feature branch takaisin masteriin. INTEGRAATIOTA EI TULISI MISSÄÄN VAIHEESSA MERGETÄ MASTERIIN. Integration branchissa on eriäviä konfiguraatiomuutoksia liittyen hakan metadatan käsittelyyn, testeihin ym. ym. ym. joita ei haluta tuotantoympäristöön.  
+
 ## Github -> Travis => docker push => Heroku
 
 .travis.yml on konfiguroitu deployaamaan herokuun on_success skriptissä, myös pull requestit buildataan, mutta niitä ei deployata. Jotta deployment onnistuu on repoa seuraavaan travikseen asetettava ympäristömuuttujiin:  
