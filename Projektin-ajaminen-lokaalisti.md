@@ -15,3 +15,5 @@ commitin joka poistaa users pagen impersonation napin:
 commitin joka estää users sivulle navigoinnin muilta kuin admineilta:  
 
 19f872a861fcc22318f1269ff0856056c073add6
+
+Ylläolevat commitit ovat valmiiksi poistettuina integration branchista testauksen helpottamiseksi.
