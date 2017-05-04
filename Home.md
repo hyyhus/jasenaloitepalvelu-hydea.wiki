@@ -1,6 +1,5 @@
 # Hydea wiki
 
-[[Branchit]]
 
 [[Tietomalli]]
 
